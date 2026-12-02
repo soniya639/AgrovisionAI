@@ -1,17 +1,46 @@
-# agrovision_ai
+# AgroVision AI - Smart Crop Disease Detection
 
-A new Flutter project.
+AI-powered web app that helps farmers detect crop diseases early.
+Farmers can upload a photo of an infected leaf and get instant results.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Upload Leaf Photo - Farmer uploads photo of infected leaf
+- Disease Detection - AI identifies the disease from the photo
+- Confidence Level - Shows how sure AI is about the result
+- Treatment Suggestions - Suggests treatment and suitable pesticides
+- Prevention Tips - Gives prevention tips in simple language
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Used
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Python
+- Generative AI
+- Machine Learning
+- HTML, CSS, JavaScript
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How It Works
+
+1. Farmer takes photo of infected leaf
+2. Farmer uploads photo in the app
+3. AI analyses the photo and identifies the disease
+4. App shows disease name with confidence level
+5. App suggests treatment, pesticides and prevention tips
+
+## Who Can Use This App?
+
+- Farmers - To detect crop diseases early and save crops
+- Agriculture Students - To learn about crop diseases
+
+## Future Scope
+
+- Support for more crops and diseases
+- Telugu language support for farmers
+- Weather based crop advice
+
+## Created By
+
+S Soniya
+B.Tech CSE (Artificial Intelligence)
+Sreenivasa Institute of Technology And Management Studies, Chittoor
+GitHub: github.com/soniya639
+LinkedIn: linkedin.com/in/soniya-yadavs
